@@ -1,0 +1,15 @@
+# Jangan pernah ikut terkirim: berisi API key asli
+.env
+
+# Cache index vektor (dibuat ulang otomatis saat aplikasi dijalankan)
+vectorstore/
+
+# Berkas kerja pribadi
+Panduan_Tugas_Chatbot.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
